@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720">
+  <rect width="1400" height="720" fill="#d7c18f"/>
+  <rect x="76" y="78" width="430" height="564" rx="30" fill="#f4ecdf"/>
+  <rect x="548" y="78" width="350" height="564" rx="30" fill="#15181d"/>
+  <rect x="936" y="78" width="388" height="564" rx="30" fill="#f4ecdf"/>
+  <text x="140" y="170" fill="#171a20" font-family="Georgia, serif" font-size="58">Recruitment</text>
+  <text x="140" y="228" fill="#171a20" font-family="Georgia, serif" font-size="58">Process</text>
+  <text x="618" y="190" fill="#f4ecdf" font-family="Georgia, serif" font-size="54">HR Analytics</text>
+  <text x="998" y="170" fill="#171a20" font-family="Georgia, serif" font-size="52">Quality</text>
+  <text x="998" y="222" fill="#171a20" font-family="Georgia, serif" font-size="52">of Hire</text>
+  <rect x="140" y="308" width="280" height="18" rx="9" fill="#c9bba8"/>
+  <rect x="140" y="338" width="220" height="18" rx="9" fill="#ddd4ca"/>
+  <rect x="140" y="368" width="300" height="18" rx="9" fill="#ddd4ca"/>
+  <path d="M640 360 C720 280, 780 460, 854 390" fill="none" stroke="#c57856" stroke-width="5" stroke-dasharray="6 14"/>
+  <circle cx="640" cy="360" r="12" fill="#c57856"/><circle cx="854" cy="390" r="12" fill="#d7c18f"/>
+  <rect x="998" y="320" width="220" height="18" rx="9" fill="#c9bba8"/>
+  <rect x="998" y="350" width="180" height="18" rx="9" fill="#ddd4ca"/>
+  <rect x="998" y="380" width="260" height="18" rx="9" fill="#ddd4ca"/>
+</svg>
